@@ -15,6 +15,8 @@ ngrok -config ngrok.cfg -subdomain myapp 80
 myapp 自定义的域名, 80 为需要映射到的本机端口
 使用http://myapp.ngrok.natapp.cn 访问
 
+* **最终发现上面的natal的server也不好使了，可以使用http://www.ngrok.cc **
+
 ## 微信服务验证
 
 ## 接收微信消息及事件
